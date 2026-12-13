@@ -1,5 +1,5 @@
 #### Variables ####
-set $main DP-3
+set $main DP-1
 set $secondary HDMI-A-1
 
 set $ws1 "1"
